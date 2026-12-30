@@ -1139,7 +1139,7 @@ const VirtList = defineComponent({
             'div',
             {
               key: `slot-empty-${height}`,
-              style: `height: ${height}px`,
+              style: `height: ${height}px; display: flow-root;`,
             },
             [getSlot(this, 'empty')?.()],
           ),
